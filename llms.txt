@@ -1,27 +1,20 @@
 # MeetLevan
 
-> MeetLevan is a recruiting partner. We bring the best talent to the companies we work with, and we make sure every candidate gets a fair look, a real conversation and an honest answer, so great people don't get lost in the noise.
+> MeetLevan builds technology products for the healthcare domain. Our first products are in development: tools that give clinicians time back, keep patients informed and help care teams work as one.
 
-MeetLevan is open for business and actively recruiting. (An earlier "launching soon" placeholder page on meetlevan.com has been replaced by this site.)
+## What we're building (in development)
+- For clinicians: less admin, more care. A tool that takes repetitive work off a clinician's plate.
+- For patients: always in the loop. A clear way for patients to know what's happening with their care and what comes next.
+- For care teams: one shared picture. Helping everyone involved in a patient's care see the same information and act on it together.
 
-## For companies
-- A shortlist of candidates we've met and vetted, so you interview people who fit
-- We learn your team, culture and what great looks like first
-- We handle searching, outreach, first conversations and scheduling
-- Every hiring decision stays with you
+## How we build
+- Built with clinicians, alongside the people doing the work
+- Privacy by design, handling patient data with care from the start
+- Simple enough to use on a busy shift
+- Fits existing care workflows instead of adding new ones
 
-## For candidates
-- Your experience gets a proper look, not a keyword scan
-- A real conversation about what you're good at and what you want next
-- Introductions to roles that make sense for your career
-- You always hear back and know where you stand
-
-## How we work
-1. Understand: the role, the team and what success looks like
-2. Search: widely, past the obvious places
-3. Meet: proper conversations with candidates, beyond the CV
-4. Introduce: a focused shortlist with our notes on fit
-5. Support: both sides through interviews, offer and start
+## Early access and partnerships
+Healthcare providers (clinics, hospitals, care teams), investors and collaborators can contact us for early access or to become an early partner.
 
 ## Contact
 - Email: himabindu@meetlevan.com

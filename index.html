@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <script>if(/\.onrender\.com$/.test(location.hostname))location.replace('https://meetlevan.com'+location.pathname+location.search+location.hash)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MeetLevan | Recruiting partner for great talent</title>
-<meta name="claude:search" content="Website for MeetLevan, a recruiting partner that brings strong talent to companies and makes sure every candidate gets a fair chance instead of being lost in the noise. One landing page with sections for companies and for candidates, how the process works, a promise to candidates, FAQ and contact. Bold emerald, pink and black blocks on white with an illustration of people standing out from a crowd of dots.">
-<meta name="description" content="MeetLevan is a recruiting partner. We bring the best talent to the companies we work with, and make sure every candidate gets a fair chance, not lost in the noise.">
+<title>MeetLevan | Technology products for healthcare</title>
+<meta name="claude:search" content="Teaser website for MeetLevan, a company building technology products for healthcare. A single landing page with a bold hero, an animated heartbeat line that becomes a product window, the problems in healthcare work it targets, three products in development shown as blurred previews, its principles and early-access contact. Emerald, pink and black blocks on white, like a startup coming-soon page.">
+<meta name="description" content="MeetLevan builds technology products for healthcare: tools that give clinicians time back, keep patients informed and help care teams work as one. Something new is on the way.">
 <link rel="canonical" href="https://meetlevan.com/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#00a86b">
@@ -14,12 +14,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MeetLevan">
 <meta property="og:url" content="https://meetlevan.com/">
-<meta property="og:title" content="MeetLevan | Recruiting partner for great talent">
-<meta property="og:description" content="We bring the best talent to the companies we work with, and make sure every candidate gets a fair chance, not lost in the noise.">
+<meta property="og:title" content="MeetLevan | Technology products for healthcare">
+<meta property="og:description" content="Healthcare deserves software as good as the people who deliver it. We're building it. Get early access.">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="MeetLevan | Recruiting partner for great talent">
-<meta name="twitter:description" content="We bring the best talent to the companies we work with, and make sure every candidate gets a fair chance, not lost in the noise.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"MeetLevan","url":"https://meetlevan.com/","email":["himabindu@meetlevan.com","vaishnavisriyaa@meetlevan.com"],"description":"MeetLevan is a recruiting partner that brings the best talent to companies and makes sure every candidate gets a fair chance."}</script>
+<meta name="twitter:title" content="MeetLevan | Technology products for healthcare">
+<meta name="twitter:description" content="Healthcare deserves software as good as the people who deliver it. We're building it. Get early access.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"MeetLevan","url":"https://meetlevan.com/","email":["himabindu@meetlevan.com","vaishnavisriyaa@meetlevan.com"],"description":"MeetLevan builds technology products for the healthcare domain: tools for clinicians, patients and care teams."}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -35,7 +35,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Gr
 svg{max-width:100%}
 a{color:inherit}
 h1,h2,h3{font-weight:800;line-height:1.05;margin:0;letter-spacing:-.02em}
-h1{font-size:clamp(40px,5.6vw,68px)}
+h1{font-size:clamp(42px,6vw,76px)}
 h2{font-size:clamp(32px,4vw,52px)}
 h3{font-size:22px;line-height:1.15}
 p{margin:0}
@@ -43,93 +43,78 @@ p{margin:0}
 .wrap{max-width:1240px;margin-inline:auto}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--blk);transition:transform .15s;text-align:center}
 .btn:hover{transform:translateY(-2px)}
-a:focus-visible,summary:focus-visible{outline:3px solid var(--em);outline-offset:3px}
+a:focus-visible{outline:3px solid var(--em);outline-offset:3px}
 .btn.dark{background:var(--blk);color:#fff}
 .btn.ghost{background:transparent;color:var(--ink);border-color:currentColor}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;padding:6px 14px;border-radius:999px;background:var(--pink);color:#0b0b0b}
+.pill i{width:8px;height:8px;border-radius:50%;background:#e0245e}
 
-/* brand */
+/* brand + nav */
 .logo{display:flex;align-items:center;gap:10px;font-size:22px;text-decoration:none;letter-spacing:-.02em;font-weight:500}
 .logo b{font-weight:800}
 .mark{flex:none;width:32px;height:32px;border-radius:9px;background:var(--em);display:grid;place-items:center}
-
-/* nav */
 .top{position:sticky;top:0;z-index:5;padding-block:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:24px;height:68px}
 .top ul{display:flex;gap:28px;list-style:none;margin:0 0 0 auto;padding:0}
 .top ul a{text-decoration:none;font-weight:500;color:var(--mute)}
 .top ul a:hover{color:var(--ink)}
-.top .btn{min-height:42px;padding:0 18px}
+.top .btn{min-height:42px;padding:0 18px;white-space:nowrap}
+@media(max-width:400px){.top .btn{padding:0 14px;font-size:15px}.top .logo{font-size:20px}}
 @media(max-width:820px){.top ul{display:none}.top .btn{margin-left:auto}}
 
 /* hero */
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{margin-top:20px}
+.hero h1 em{font-style:normal;color:var(--em2)}
 .hero .lede{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:32em;margin:22px 0 32px}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
-@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-.stage{position:relative;border-radius:28px;background:var(--em);overflow:hidden;aspect-ratio:6/5}
+@media(max-width:940px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.stage{position:relative;border-radius:28px;background:#0b0b0b;overflow:hidden;aspect-ratio:6/5}
 .stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.pulse{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.4s ease-out .3s forwards}
+.blip{animation:blip 1.6s ease-in-out infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes blip{50%{opacity:.25}}
 
-/* three blocks */
-.box{padding-top:0}
-.box .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;border-radius:28px;overflow:hidden;border:2px solid var(--blk)}
-.cell{padding:clamp(24px,3vw,44px);display:flex;flex-direction:column;gap:14px;min-height:280px}
-.cell h3{font-size:clamp(26px,2.6vw,34px)}
-.cell .ic{width:56px;height:56px;margin-bottom:auto}
-.c1{background:var(--em);color:#04140d}
-.c2{background:var(--pink);color:#0b0b0b}
-.c3{background:var(--blk);color:#fff}.c3 p{color:#cfd8d3}
-@media(max-width:900px){.box .wrap{grid-template-columns:minmax(0,1fr)}.cell{min-height:0}.cell .ic{margin-bottom:8px}}
+/* problem */
+.problem{background:var(--pink);color:#0b0b0b}
+.problem .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.problem ul{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.problem li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;padding:20px 0;border-bottom:2px solid #0b0b0b;font-size:19px;font-weight:600;line-height:1.35}
+.problem li:first-child{padding-top:0}
+.problem li span{font-weight:500;display:block;font-size:16px;color:#4a3a40;margin-top:4px}
+.x{width:30px;height:30px;border-radius:50%;background:#0b0b0b;display:grid;place-items:center;margin-top:2px}
+@media(max-width:860px){.problem .wrap{grid-template-columns:minmax(0,1fr)}}
 
-/* two sides */
+/* products */
 .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:clamp(28px,4vw,56px)}
 .head p{color:var(--mute);font-size:18px;max-width:32em}
 @media(max-width:800px){.head{grid-template-columns:minmax(0,1fr)}}
-.sides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.side{border-radius:28px;padding:clamp(24px,3.5vw,48px);display:flex;flex-direction:column;gap:18px}
-.side.co{background:var(--soft)}
-.side.ta{background:var(--pink);color:#0b0b0b}
-.side ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.side li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;font-size:17px}
-.side li b{display:block}
-.side li span{color:var(--mute)}
-.side.ta li span{color:#4a3a40}
-.side .btn{align-self:flex-start;margin-top:auto}
-.side.ta .btn{border-color:#0b0b0b;background:#0b0b0b;color:#fff}
-.dot{width:28px;height:28px;border-radius:50%;background:var(--em);display:grid;place-items:center;margin-top:1px}
-@media(max-width:860px){.sides{grid-template-columns:minmax(0,1fr)}}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{border:2px solid var(--blk);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;background:var(--bg)}
+.peek{position:relative;height:190px;overflow:hidden}
+.peek .ui{position:absolute;inset:22px 22px -20px;border-radius:14px;background:#fff;box-shadow:0 10px 30px -10px rgba(0,0,0,.35);padding:16px;display:grid;gap:10px;align-content:start;filter:blur(3.5px)}
+.peek .ui b{height:10px;border-radius:5px;background:#0b0b0b;opacity:.85}
+.peek .ui s{height:8px;border-radius:4px;background:#0b0b0b;opacity:.2;text-decoration:none}
+.peek .ui u{height:34px;border-radius:10px;text-decoration:none}
+.peek .lock{position:absolute;inset:0;display:grid;place-items:center}
+.peek .lock span{display:inline-flex;align-items:center;gap:8px;background:#0b0b0b;color:#fff;font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
+.card .txt{padding:24px;display:flex;flex-direction:column;gap:10px;border-top:2px solid var(--blk)}
+.card .txt p{color:var(--mute)}
+.card .for{font-size:14px;font-weight:700;color:var(--em2)}
+@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
 
-/* steps */
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink)}
-.steps li{padding:24px 24px 0 0;position:relative}
-.steps li::before{content:"";position:absolute;top:-9px;left:0;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--ink)}
-.steps li:last-child::before{background:var(--em);border-color:var(--em)}
-.steps .n{display:block;font-weight:800;font-size:15px;color:var(--em2);margin:6px 0 10px}
-.steps p{color:var(--mute);margin-top:10px}
-@media(max-width:1000px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:36px}}
-@media(max-width:620px){.steps{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid var(--ink);padding-left:20px;row-gap:28px}.steps li{padding:0}.steps li::before{left:-29px;top:4px}.steps .n{margin-top:0}}
+/* principles */
+.princ{background:var(--blk);color:#fff}
+.princ .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.princ p.big{font-size:18px;color:#cfd8d3;margin-top:20px;max-width:30em}
+.rules{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 32px}
+.rules li{display:flex;flex-direction:column;gap:8px;padding-top:18px;border-top:2px solid var(--em)}
+.rules p{color:#b9c4be}
+@media(max-width:860px){.princ .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.rules{grid-template-columns:minmax(0,1fr)}}
 
-/* promise */
-.promise{background:var(--blk);color:#fff}
-.promise .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:start}
-.promise p.big{font-size:18px;color:#cfd8d3;margin-top:20px;max-width:30em}
-.rules{list-style:none;margin:0;padding:0}
-.rules li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;padding:22px 0;border-bottom:1px solid #2a2f2c}
-.rules li:first-child{padding-top:0}
-.rules p{color:#b9c4be;margin-top:6px}
-.chk{width:32px;height:32px;border-radius:50%;background:var(--em);display:grid;place-items:center}
-@media(max-width:860px){.promise .wrap{grid-template-columns:minmax(0,1fr)}}
-
-/* faq */
-.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px)}
-details{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:22px 0;font-weight:700;font-size:19px;min-height:44px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--em);color:#04140d;font-size:22px;font-weight:600;transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{padding:0 48px 22px 0;color:var(--mute)}
-@media(max-width:860px){.faq .wrap{grid-template-columns:minmax(0,1fr)}details p{padding-right:0}}
-
-/* contact */
+/* cta */
 .cta{background:var(--em);color:#04140d;position:relative;overflow:hidden}
 .cta::after{content:"";position:absolute;right:-140px;top:-160px;width:440px;height:440px;border-radius:50%;background:var(--pink)}
 .cta .wrap{position:relative;z-index:1}
@@ -148,7 +133,7 @@ footer .links{display:flex;gap:24px;flex-wrap:wrap}
 footer a{text-decoration:none}footer a:hover{color:#fff}
 .slim{padding-block:32px}
 
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,summary::after{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.pulse{animation:none;stroke-dashoffset:0}.blip{animation:none}}
 </style>
 </head>
 <body>
@@ -158,13 +143,12 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
     <a class="logo" href="#home" aria-label="MeetLevan home"><span class="mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#04140d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v16h12"/></svg></span><span>Meet<b>Levan</b></span></a>
     <nav aria-label="Main">
       <ul>
-        <li><a href="#companies">For companies</a></li>
-        <li><a href="#talent">For talent</a></li>
-        <li><a href="#how">How we work</a></li>
-        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#why">Why</a></li>
+        <li><a href="#building">What we're building</a></li>
+        <li><a href="#principles">How we build</a></li>
       </ul>
     </nav>
-    <a class="btn dark" href="#contact">Get in touch</a>
+    <a class="btn dark" href="#early">Get early access</a>
   </div>
 </header>
 
@@ -172,101 +156,63 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 <section class="band hero" id="home">
   <div class="wrap">
     <div>
-      <h1>Great people shouldn't get lost in the noise.</h1>
-      <p class="lede">MeetLevan is a recruiting partner. We bring the best talent to the companies we work with, and we make sure every candidate gets a fair look, a real conversation and an honest answer.</p>
+      <span class="pill"><i></i>Something new for healthcare is on the way</span>
+      <h1>Healthcare deserves software as good as its people.</h1>
+      <p class="lede">MeetLevan builds technology products for healthcare. We're working with the people who deliver care to build tools that give clinicians time back, keep patients in the loop and help care teams work as one.</p>
       <div class="ctas">
-        <a class="btn dark" href="#companies">I'm hiring</a>
-        <a class="btn ghost" href="#talent">I'm looking for a role</a>
+        <a class="btn dark" href="#early">Get early access</a>
+        <a class="btn ghost" href="#building">See what's coming</a>
       </div>
     </div>
-    <div class="stage" role="img" aria-label="Illustration: a crowd of small dots, with a few people highlighted and connected to a team">
+    <div class="stage" role="img" aria-label="Illustration: a heartbeat line running across a dark screen into a product window">
       <svg id="art" viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice"></svg>
     </div>
   </div>
 </section>
 
-<section class="band box" aria-label="What MeetLevan does">
-  <div class="wrap">
-    <div class="cell c1">
-      <svg class="ic" viewBox="0 0 56 56" fill="none" stroke="#04140d" stroke-width="3.5" stroke-linecap="round"><circle cx="24" cy="24" r="14"/><path d="M34.5 34.5 46 46"/></svg>
-      <h3>We find the best</h3>
-      <p>We search well beyond the usual job boards to find people with the skills, drive and character your team needs.</p>
-    </div>
-    <div class="cell c2">
-      <svg class="ic" viewBox="0 0 56 56" fill="none" stroke="#0b0b0b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="28" cy="20" r="9"/><path d="M11 48c2-10 9-15 17-15s15 5 17 15"/></svg>
-      <h3>We see everyone</h3>
-      <p>A strong candidate can be one application among hundreds. We make sure talent is noticed for what it can do, not lost in a pile.</p>
-    </div>
-    <div class="cell c3">
-      <svg class="ic" viewBox="0 0 56 56" fill="none" stroke="#00a86b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 30h12l6-8 8 6 6-8h8"/><circle cx="20" cy="30" r="3" fill="#00a86b"/><circle cx="40" cy="20" r="3" fill="#00a86b"/></svg>
-      <h3>We make the match</h3>
-      <p>When the right person meets the right team, both sides win. That's the only outcome we work toward.</p>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="companies">
-  <div class="wrap">
-    <div class="head">
-      <h2>One partner for both sides of the hire</h2>
-      <p>We work for the companies we recruit for, and we look after the candidates we meet along the way. Good hiring needs both.</p>
-    </div>
-    <div class="sides">
-      <div class="side co">
-        <h3>For companies</h3>
-        <ul id="co"></ul>
-        <a class="btn dark" href="#contact">Hire with MeetLevan</a>
-      </div>
-      <div class="side ta" id="talent">
-        <h3>For talent</h3>
-        <ul id="ta"></ul>
-        <a class="btn" href="#contact">Share your profile</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="how" style="padding-top:0">
-  <div class="wrap">
-    <div class="head">
-      <h2>How we work</h2>
-      <p>A clear, personal process from the first conversation to the first day in the new job.</p>
-    </div>
-    <ol class="steps" id="steps"></ol>
-  </div>
-</section>
-
-<section class="band promise">
+<section class="band problem" id="why">
   <div class="wrap">
     <div>
-      <h2>Everyone deserves a fair chance.</h2>
-      <p class="big">Great careers shouldn't depend on luck, connections or getting noticed in a crowded inbox. This is what every candidate can expect from us.</p>
+      <h2>Care is human. Too much of the work around it isn't.</h2>
+    </div>
+    <ul id="probs"></ul>
+  </div>
+</section>
+
+<section class="band" id="building">
+  <div class="wrap">
+    <div class="head">
+      <h2>What we're building</h2>
+      <p>Three products, each built for the people who use them every day. We'll show more soon. Get early access to see them first.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<section class="band princ" id="principles">
+  <div class="wrap">
+    <div>
+      <h2>How we build</h2>
+      <p class="big">Healthcare runs on trust. Every product we make starts from the people who'll use it and the patients it serves.</p>
     </div>
     <ul class="rules" id="rules"></ul>
   </div>
 </section>
 
-<section class="band faq" id="faq">
+<section class="band cta" id="early">
   <div class="wrap">
-    <h2>Questions, answered</h2>
-    <div id="qs"></div>
-  </div>
-</section>
-
-<section class="band cta" id="contact">
-  <div class="wrap">
-    <h2>Let's meet.</h2>
+    <h2>Be first to see what we're building.</h2>
     <p class="mails">Write to us at <a href="mailto:himabindu@meetlevan.com">himabindu@meetlevan.com</a> or <a href="mailto:vaishnavisriyaa@meetlevan.com">vaishnavisriyaa@meetlevan.com</a></p>
     <div class="ways">
       <div class="way">
-        <h3>You're hiring</h3>
-        <p>Tell us about the role and your team. We'll come back to you with how we'd approach the search.</p>
-        <a class="btn" href="mailto:himabindu@meetlevan.com,vaishnavisriyaa@meetlevan.com?subject=Hiring%20with%20MeetLevan">Email us about a role</a>
+        <h3>You work in healthcare</h3>
+        <p>Run a clinic, hospital or care team? Tell us what slows your work down. Early partners help shape what we build.</p>
+        <a class="btn" href="mailto:himabindu@meetlevan.com,vaishnavisriyaa@meetlevan.com?subject=Partnering%20with%20MeetLevan">Become an early partner</a>
       </div>
       <div class="way">
-        <h3>You're looking for your next role</h3>
-        <p>Send us your CV and a few lines about what you're looking for. We'll be in touch.</p>
-        <a class="btn" href="mailto:himabindu@meetlevan.com,vaishnavisriyaa@meetlevan.com?subject=My%20profile%20for%20MeetLevan">Send us your CV</a>
+        <h3>You want to follow along</h3>
+        <p>Investor, collaborator or just curious? Get in touch and we'll keep you posted as we launch.</p>
+        <a class="btn" href="mailto:himabindu@meetlevan.com,vaishnavisriyaa@meetlevan.com?subject=Early%20access%20to%20MeetLevan">Get early access</a>
       </div>
     </div>
   </div>
@@ -276,7 +222,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 <footer class="band slim">
   <div class="wrap">
     <a class="logo" href="#home"><span class="mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#04140d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v16h12"/></svg></span><span>Meet<b>Levan</b></span></a>
-    <nav class="links" aria-label="Footer"><a href="#companies">For companies</a><a href="#talent">For talent</a><a href="#faq">FAQ</a><a href="mailto:himabindu@meetlevan.com">himabindu@meetlevan.com</a><a href="mailto:vaishnavisriyaa@meetlevan.com">vaishnavisriyaa@meetlevan.com</a></nav>
+    <nav class="links" aria-label="Footer"><a href="mailto:himabindu@meetlevan.com">himabindu@meetlevan.com</a><a href="mailto:vaishnavisriyaa@meetlevan.com">vaishnavisriyaa@meetlevan.com</a></nav>
     <span>© <span id="yr">2026</span> MeetLevan</span>
   </div>
 </footer>
@@ -284,71 +230,54 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 <script>
 {
   const $=id=>document.getElementById(id);
-  const tick=(c='#04140d')=>`<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>`;
-  const list=a=>a.map(([b,s])=>`<li><span class="dot">${tick()}</span><div><b>${b}</b><span>${s}</span></div></li>`).join('');
+  const ico=(d,c='#04140d')=>`<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
 
-  $('co').innerHTML=list([
-    ["A shortlist worth your time","Candidates we've met and vetted, so you interview the people who fit."],
-    ["We learn your team first","The role, the culture and what great looks like for you."],
-    ["We do the legwork","Searching, outreach, first conversations and scheduling."],
-    ["You make the call","We advise; every hiring decision stays with you."]
-  ]);
-  $('ta').innerHTML=list([
-    ["You'll be seen","Your experience gets a proper look, not a keyword scan."],
-    ["A real conversation","We get to know what you're good at and what you want next."],
-    ["Roles that fit you","We introduce you to opportunities that make sense for your career."],
-    ["An honest answer","You'll always know where you stand."]
-  ]);
+  $('probs').innerHTML=[
+    ["Clinicians spend too much of their day on screens and paperwork","Time that should go to patients goes to clicks, forms and re-typing."],
+    ["Systems that don't talk to each other","Information gets stuck between departments, tools and teams."],
+    ["Patients left waiting for answers","Updates, results and next steps are too hard to find."]
+  ].map(([b,s])=>`<li><span class="x">${ico('M7 7l10 10M17 7 7 17','#ffd6e0')}</span><div>${b}<span>${s}</span></div></li>`).join('');
 
-  const steps=[
-    ["Understand","We start by listening: the role, the team and what success looks like."],
-    ["Search","We look widely, past the obvious places, to find people who fit."],
-    ["Meet","We talk with candidates properly, so we know them beyond their CV."],
-    ["Introduce","You meet a focused shortlist, each with our notes on why they fit."],
-    ["Support","We stay with both sides through interviews, the offer and the start."]
-  ];
-  $('steps').innerHTML=steps.map(([h,p],i)=>`<li><span class="n">Step ${i+1}</span><h3>${h}</h3><p>${p}</p></li>`).join('');
+  const tones=[['#00a86b','#ffd6e0'],['#ffd6e0','#00a86b'],['#0b0b0b','#00a86b']];
+  $('cards').innerHTML=[
+    ["For clinicians","Less admin, more care","A tool that takes the repetitive work off a clinician's plate, so more of the shift goes to patients."],
+    ["For patients","Always in the loop","A clear, simple way for patients to know what's happening with their care and what comes next."],
+    ["For care teams","One shared picture","Helping everyone involved in a patient's care see the same information and act on it together."]
+  ].map(([f,h,p],i)=>`<article class="card">
+      <div class="peek" style="background:${tones[i][0]}">
+        <div class="ui"><b style="width:55%"></b><s style="width:85%"></s><s style="width:70%"></s><u style="background:${tones[i][1]}"></u><s style="width:60%"></s><s style="width:78%"></s></div>
+        <div class="lock"><span>${ico('M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z','#ffffff')}In development</span></div>
+      </div>
+      <div class="txt"><span class="for">${f}</span><h3>${h}</h3><p>${p}</p></div>
+    </article>`).join('');
 
   $('rules').innerHTML=[
-    ["Your application is looked at properly","We take the time to understand your experience and potential."],
-    ["Skills over pedigree","We care about what you can do, not just where you studied or worked."],
-    ["You'll hear back","No silence. We let candidates know where they stand at every stage."],
-    ["Honest, useful feedback","When it's not the right fit, we tell you, and tell you why where we can."]
-  ].map(([h,p])=>`<li><span class="chk">${tick()}</span><div><h3>${h}</h3><p>${p}</p></div></li>`).join('');
+    ["Built with clinicians","We design alongside the people doing the work, not around them."],
+    ["Privacy by design","Patient data is handled with care from the very first line of code."],
+    ["Simple on a busy shift","If it takes training to use, it isn't finished yet."],
+    ["Fits how care works","Our tools work with existing workflows instead of adding new ones."]
+  ].map(([h,p])=>`<li><h3>${h}</h3><p>${p}</p></li>`).join('');
 
-  $('qs').innerHTML=[
-    ["What kind of roles do you recruit for?","We work across a range of roles and industries. Tell us about the position you need to fill, or the kind of role you're looking for, and we'll let you know how we can help."],
-    ["How do we start working together?","Get in touch with a short description of the role. We'll set up a conversation to understand your team and what you need, then agree how we'll run the search."],
-    ["I'm looking for a job. How do I get in touch?","Email us your CV and a few lines about what you're looking for. We'll review it properly and reach out when there's a role that fits."],
-    ["What happens after I send my CV?","We read it, and if your experience matches a role we're working on, we'll set up a conversation. Either way, we'll keep you informed rather than leave you waiting."],
-    ["Do you replace our in-house hiring team?","No. We work alongside your team, taking on the search and the first conversations so your people can focus on interviews and decisions."]
-  ].map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
-
-  /* hero illustration: a crowd of dots, a few people standing out and joining a team */
-  let s=7;const r=()=>(s=(s*16807)%2147483647)/2147483647;
-  const ns='http://www.w3.org/2000/svg';
-  const picks=[[118,120],[232,250],[92,352],[262,420]];
-  let crowd='';
-  for(let i=0;i<190;i++){
-    const x=20+r()*330,y=20+r()*460,rad=3+r()*5;
-    if(picks.some(([px,py])=>Math.hypot(px-x,py-y)<36))continue;
-    crowd+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad.toFixed(1)}" fill="#04140d" opacity="${(.12+r()*.18).toFixed(2)}"/>`;
-  }
-  const card={x:388,y:130,w:182,h:250};
-  const rows=picks.map((_,i)=>card.y+78+i*42);
-  const fills=['#ffd6e0','#ffffff','#ffd6e0','#ffffff'];
-  const links=picks.map(([x,y],i)=>`<path d="M${x+20} ${y} C ${x+150} ${y}, ${card.x-90} ${rows[i]}, ${card.x+14} ${rows[i]}" fill="none" stroke="#04140d" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/>`).join('');
-  const person=(x,y,f)=>`<g><ellipse cx="${x+3}" cy="${y+26}" rx="20" ry="5" fill="#04140d" opacity=".18"/><circle cx="${x}" cy="${y}" r="22" fill="${f}" stroke="#04140d" stroke-width="3"/><circle cx="${x}" cy="${y-5}" r="7" fill="#04140d"/><path d="M${x-12} ${y+14} q12 -16 24 0" fill="#04140d"/></g>`;
-  const people=picks.map(([x,y],i)=>person(x,y,fills[i])).join('');
-  const rowsSvg=rows.map((y,i)=>`<circle cx="${card.x+30}" cy="${y}" r="12" fill="${i%2?'#bfe9d6':'#ffd6e0'}" stroke="#04140d" stroke-width="2"/><rect x="${card.x+52}" y="${y-9}" width="${[96,80,104,72][i]}" height="8" rx="4" fill="#04140d"/><rect x="${card.x+52}" y="${y+4}" width="${[64,88,56,76][i]}" height="6" rx="3" fill="#04140d" opacity=".25"/>`).join('');
+  /* hero: heartbeat line that runs into a product window */
+  const y=250;
+  const beat=x=>`L${x} ${y} L${x+14} ${y-18} L${x+26} ${y+10} L${x+40} ${y-120} L${x+56} ${y+70} L${x+70} ${y-12} L${x+84} ${y}`;
+  const path=`M-10 ${y} L60 ${y} ${beat(60)} L200 ${y} ${beat(200)} L330 ${y}`;
+  let grid='';
+  for(let gx=0;gx<=600;gx+=40)grid+=`<path d="M${gx} 0V500" stroke="#ffffff" stroke-opacity=".06"/>`;
+  for(let gy=10;gy<=500;gy+=40)grid+=`<path d="M0 ${gy}H600" stroke="#ffffff" stroke-opacity=".06"/>`;
+  const W={x:330,y:120,w:240,h:260};
+  const rows=[0,1,2].map(i=>{const ry=W.y+120+i*44;return `<circle cx="${W.x+30}" cy="${ry}" r="12" fill="${i==1?'#ffd6e0':'#bfe9d6'}"/><rect x="${W.x+52}" y="${ry-9}" width="${[120,96,132][i]}" height="8" rx="4" fill="#0b0b0b"/><rect x="${W.x+52}" y="${ry+4}" width="${[80,110,70][i]}" height="6" rx="3" fill="#0b0b0b" opacity=".25"/>`}).join('');
   $('art').innerHTML=
-    `<circle cx="560" cy="470" r="150" fill="#ffd6e0"/><circle cx="40" cy="-10" r="110" fill="#00915c"/>`+
-    crowd+links+
-    `<rect x="${card.x+6}" y="${card.y+10}" width="${card.w}" height="${card.h}" rx="20" fill="#04140d" opacity=".25"/>`+
-    `<rect x="${card.x}" y="${card.y}" width="${card.w}" height="${card.h}" rx="20" fill="#ffffff" stroke="#04140d" stroke-width="3"/>`+
-    `<rect x="${card.x}" y="${card.y}" width="${card.w}" height="52" rx="20" fill="#0b0b0b"/><rect x="${card.x}" y="${card.y+30}" width="${card.w}" height="22" fill="#0b0b0b"/>`+
-    `<text x="${card.x+20}" y="${card.y+33}" fill="#ffffff" font-family="Schibsted Grotesk, system-ui, sans-serif" font-weight="800" font-size="19">Your team</text>`+
-    rowsSvg+people;
+    `<circle cx="560" cy="480" r="150" fill="#00a86b" opacity=".9"/><circle cx="20" cy="30" r="90" fill="#ffd6e0" opacity=".12"/>`+grid+
+    `<rect x="${W.x+8}" y="${W.y+12}" width="${W.w}" height="${W.h}" rx="22" fill="#000000" opacity=".5"/>`+
+    `<rect x="${W.x}" y="${W.y}" width="${W.w}" height="${W.h}" rx="22" fill="#ffffff"/>`+
+    `<rect x="${W.x}" y="${W.y}" width="${W.w}" height="54" rx="22" fill="#00a86b"/><rect x="${W.x}" y="${W.y+32}" width="${W.w}" height="22" fill="#00a86b"/>`+
+    `<circle cx="${W.x+24}" cy="${W.y+27}" r="6" fill="#04140d" opacity=".35"/><circle cx="${W.x+42}" cy="${W.y+27}" r="6" fill="#04140d" opacity=".35"/><circle cx="${W.x+60}" cy="${W.y+27}" r="6" fill="#04140d" opacity=".35"/>`+
+    `<text x="${W.x+24}" y="${W.y+92}" fill="#0b0b0b" font-family="Schibsted Grotesk, system-ui, sans-serif" font-weight="800" font-size="20">Coming soon</text>`+
+    rows+
+    `<path class="pulse" d="${path}" fill="none" stroke="#00e08f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`+
+    `<circle class="blip" cx="330" cy="${y}" r="9" fill="#00e08f"/>`+
+    `<rect x="40" y="410" width="188" height="40" rx="20" fill="#ffd6e0"/><circle cx="62" cy="430" r="5" fill="#e0245e" class="blip"/><text x="76" y="436" fill="#0b0b0b" font-family="Schibsted Grotesk, system-ui, sans-serif" font-weight="700" font-size="16">In development</text>`;
 
   $('yr').textContent=new Date().getFullYear();
 }
