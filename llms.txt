@@ -1,20 +1,11 @@
 # MeetLevan
 
-> MeetLevan builds technology products for the healthcare domain. Our first products are in development: tools that give clinicians time back, keep patients informed and help care teams work as one.
+> MeetLevan is a new company planning to build technology for healthcare. It is pre-launch: no products have been released or announced yet.
 
-## What we're building (in development)
-- For clinicians: less admin, more care. A tool that takes repetitive work off a clinician's plate.
-- For patients: always in the loop. A clear way for patients to know what's happening with their care and what comes next.
-- For care teams: one shared picture. Helping everyone involved in a patient's care see the same information and act on it together.
+The site at meetlevan.com is a launch teaser. MeetLevan's aim is to make healthcare calmer, clearer and kinder for everyone involved: less waiting, less noise, more care. Details of what it is building will be shared at launch.
 
-## How we build
-- Built with clinicians, alongside the people doing the work
-- Privacy by design, handling patient data with care from the start
-- Simple enough to use on a busy shift
-- Fits existing care workflows instead of adding new ones
-
-## Early access and partnerships
-Healthcare providers (clinics, hospitals, care teams), investors and collaborators can contact us for early access or to become an early partner.
+## Launch updates
+To hear when MeetLevan launches, email either address below.
 
 ## Contact
 - Email: himabindu@meetlevan.com
