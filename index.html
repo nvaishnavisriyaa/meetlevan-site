@@ -5,8 +5,8 @@
 <script>if(/\.onrender\.com$/.test(location.hostname))location.replace('https://meetlevan.com'+location.pathname+location.search+location.hash)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MeetLevan | Transformational impact in healthcare</title>
-<meta name="claude:search" content="Launch teaser page for MeetLevan, a new company whose vision is transformational impact in healthcare. A dark, glowing night-green page with a huge headline, a heartbeat line that draws itself across the screen with a travelling light, rotating phrases about what healthcare can become, a bold vision statement, and a 'be the first to know' email button. Coming-soon or pre-launch landing page.">
-<meta name="description" content="MeetLevan exists to bring transformational impact to healthcare. We're at the very beginning, and we're thinking big. Be the first to know what comes next.">
+<meta name="claude:search" content="Launch teaser page for MeetLevan, a new company whose vision is transformational impact in healthcare. A dark, glowing night-green page with a huge headline, a heartbeat line that draws itself across the screen with a travelling light, a scrolling ticker band, rotating phrases imagining what healthcare could be, a bold pink 'small fixes won\'t cut it' statement, and a 'be the first to know' email button. Coming-soon or pre-launch landing page.">
+<meta name="description" content="Healthcare is overdue for a revolution. MeetLevan exists to bring transformational impact to healthcare. Join the first wave to see it before anyone else.">
 <link rel="canonical" href="https://meetlevan.com/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#03110b">
@@ -14,11 +14,11 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MeetLevan">
 <meta property="og:url" content="https://meetlevan.com/">
-<meta property="og:title" content="Transformational impact in healthcare | MeetLevan">
-<meta property="og:description" content="Our vision: transformational impact in healthcare. We're at the very beginning. Be the first to know what comes next.">
+<meta property="og:title" content="Healthcare is overdue for a revolution | MeetLevan">
+<meta property="og:description" content="Healthcare is overdue for a revolution. Something big is coming. Join the first wave.">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Transformational impact in healthcare | MeetLevan">
-<meta name="twitter:description" content="Our vision: transformational impact in healthcare. We're at the very beginning. Be the first to know what comes next.">
+<meta name="twitter:title" content="Healthcare is overdue for a revolution | MeetLevan">
+<meta name="twitter:description" content="Healthcare is overdue for a revolution. Something big is coming. Join the first wave.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"MeetLevan","url":"https://meetlevan.com/","email":"vaishnavisriyaa@meetlevan.com","description":"MeetLevan is a new company whose vision is to bring transformational impact to healthcare. Launching soon."}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,8 +74,14 @@ h1 .soft{color:transparent;background:linear-gradient(90deg,var(--pink),var(--gl
 .scroll-hint{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);font-size:13px;color:var(--mute);display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none}
 .scroll-hint span{width:1px;height:28px;background:linear-gradient(var(--mute),transparent)}
 
+/* ticker */
+.ticker{overflow:hidden;border-block:1px solid var(--line);background:#041a11;padding-block:18px;white-space:nowrap}
+.ticker .track{display:inline-flex;animation:tick 38s linear infinite}
+.ticker span{font-weight:800;font-size:clamp(18px,2.2vw,26px);letter-spacing:-.01em;color:var(--ink);padding-right:.6em}
+.ticker i{font-style:normal;color:var(--glow);margin-inline:.6em}
+@keyframes tick{to{transform:translateX(-50%)}}
 /* rotating moments */
-.moments{padding-block:clamp(80px,12vw,160px);border-top:1px solid var(--line)}
+.moments{padding-block:clamp(80px,12vw,160px)}
 .moments p.k{color:var(--mute);font-size:18px;font-weight:600}
 .moments h2{font-size:clamp(40px,7vw,96px);margin-top:18px}
 .rot{display:block;position:relative;height:1.05em;overflow:hidden}
@@ -89,7 +95,7 @@ h1 .soft{color:transparent;background:linear-gradient(90deg,var(--pink),var(--gl
 .mani .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:end}
 .mani .big{display:grid;gap:4px}
 .mani .big div{font-weight:900;font-size:clamp(44px,7.4vw,104px);letter-spacing:-.04em;line-height:.95}
-.mani .big div:nth-child(3){color:#00865a}
+.mani .big div:nth-child(3){color:#00865a;margin-top:.12em}
 .mani .side p{font-size:clamp(18px,1.8vw,22px);line-height:1.5;max-width:26em}
 .mani .side p+p{margin-top:18px}
 .mani .wrap{position:relative;z-index:1}.mani svg.wave{position:absolute;right:-40px;top:28px;width:min(460px,42vw);opacity:.22}@media(max-width:860px){.mani svg.wave{display:none}}
@@ -109,7 +115,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 footer .logo{font-size:19px;color:var(--ink)}
 
 @media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
+  html{scroll-behavior:auto}.ticker .track{transform:none}
   *,*::before,*::after{animation:none!important;transition:none!important}
   h1 .l span{transform:none}.lede,.hero .ctas{opacity:1}.trace{stroke-dashoffset:0}.runner{display:none}
 }
@@ -121,37 +127,39 @@ footer .logo{font-size:19px;color:var(--ink)}
   <div class="dots"></div><div class="spot" id="spot"></div>
   <div class="band"><nav class="wrap" aria-label="Main">
     <a class="logo" href="#top" aria-label="MeetLevan home"><span class="mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#03110b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v16h12"/></svg></span><span>Meet<b>Levan</b></span></a>
-    <a class="nav-cta" href="mailto:vaishnavisriyaa@meetlevan.com?subject=Tell%20me%20when%20MeetLevan%20launches&amp;body=Hi%20MeetLevan%2C%0A%0APlease%20let%20me%20know%20when%20you%20launch.%0A">Notify me</a>
+    <a class="nav-cta" href="mailto:vaishnavisriyaa@meetlevan.com?subject=Count%20me%20in%3A%20MeetLevan&amp;body=Hi%20MeetLevan%2C%0A%0ACount%20me%20in.%20I%27d%20like%20to%20be%20among%20the%20first%20to%20see%20what%20you%27re%20building.%0A">Join the first wave</a>
   </nav></div>
 
   <div class="band" style="flex:1;display:flex"><div class="wrap main">
-    <span class="pill"><i></i>Coming soon</span>
-    <h1><span class="l"><span>Healthcare is</span></span><span class="l"><span>about to feel</span></span><span class="l"><span>different.</span></span></h1>
-    <p class="lede">MeetLevan exists for one reason: <b>to bring transformational impact to healthcare.</b> We're at the very beginning, and we're thinking big.</p>
+    <span class="pill"><i></i>Something big is coming</span>
+    <h1><span class="l"><span>Healthcare is</span></span><span class="l"><span>overdue for a</span></span><span class="l"><span class="soft">revolution.</span></span></h1>
+    <p class="lede">We're MeetLevan, and we exist for one reason: <b>to bring transformational impact to healthcare.</b> What it looks like is still under wraps. That it's coming isn't.</p>
     <div class="ctas">
-      <a class="btn" href="mailto:vaishnavisriyaa@meetlevan.com?subject=Tell%20me%20when%20MeetLevan%20launches&amp;body=Hi%20MeetLevan%2C%0A%0APlease%20let%20me%20know%20when%20you%20launch.%0A">Be the first to know <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <small>No spam. Just one email when we launch.</small>
+      <a class="btn" href="mailto:vaishnavisriyaa@meetlevan.com?subject=Count%20me%20in%3A%20MeetLevan&amp;body=Hi%20MeetLevan%2C%0A%0ACount%20me%20in.%20I%27d%20like%20to%20be%20among%20the%20first%20to%20see%20what%20you%27re%20building.%0A">Join the first wave <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <small>One email when we launch. Nothing else.</small>
     </div>
   </div></div>
 
   <div class="ecg" aria-hidden="true"><svg id="ecg" preserveAspectRatio="none"></svg></div>
 </header>
 
+<div class="ticker" aria-hidden="true"><div class="track"><span>Transformational impact in healthcare <i>✦</i> Coming soon <i>✦</i> Bigger than an app <i>✦</i> Built for every life it touches <i>✦</i> The leap starts here <i>✦</i> </span><span>Transformational impact in healthcare <i>✦</i> Coming soon <i>✦</i> Bigger than an app <i>✦</i> Built for every life it touches <i>✦</i> The leap starts here <i>✦</i> </span></div></div>
+
 <main>
 <section class="band moments" id="moments">
   <div class="wrap">
-    <p class="k">We believe healthcare can be</p>
-    <h2><span class="rot" id="rot" aria-live="off"><span class="on">more human.</span></span></h2>
+    <p class="k">Imagine healthcare that's</p>
+    <h2><span class="rot" id="rot" aria-live="off"><span class="on">never out of reach.</span></span></h2>
   </div>
 </section>
 
 <section class="band mani">
   <svg class="wave" viewBox="0 0 520 160" fill="none" aria-hidden="true"><path d="M0 80h150l18-30 22 60 30-110 34 150 26-90 16 20h224" stroke="#160a0e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
   <div class="wrap">
-    <div class="big"><div>Think bigger.</div><div>Build bolder.</div><div>Change healthcare.</div></div>
+    <div class="big"><div>Small fixes</div><div>won't cut it.</div><div>We're here for the leap.</div></div>
     <div class="side">
-      <p>Healthcare touches every life on the planet. We believe it's ready for a leap, not a small step.</p>
-      <p>MeetLevan is where that ambition begins: a team setting out to use technology to create transformational impact in healthcare.</p>
+      <p>Healthcare touches every single life on earth. It deserves more than another incremental update.</p>
+      <p>MeetLevan is a new company with one ambition: transformational impact in healthcare. We're starting with the vision, and we're thinking far bigger than a single app.</p>
     </div>
   </div>
 </section>
@@ -159,9 +167,9 @@ footer .logo{font-size:19px;color:var(--ink)}
 
 <section class="band final" id="notify">
   <div class="wrap">
-    <h2>Be the first to know.</h2>
-    <p>Send us a note and we'll bring you along from day one.</p>
-    <a class="btn" href="mailto:vaishnavisriyaa@meetlevan.com?subject=Tell%20me%20when%20MeetLevan%20launches&body=Hi%20MeetLevan%2C%0A%0APlease%20let%20me%20know%20when%20you%20launch.%0A">Notify me at launch <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <h2>Be there when it begins.</h2>
+    <p>The first people on our list will see it before anyone else. Want in?</p>
+    <a class="btn" href="mailto:vaishnavisriyaa@meetlevan.com?subject=Count%20me%20in%3A%20MeetLevan&amp;body=Hi%20MeetLevan%2C%0A%0ACount%20me%20in.%20I%27d%20like%20to%20be%20among%20the%20first%20to%20see%20what%20you%27re%20building.%0A">Count me in <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <div class="mails"><span>Or write to us:</span><a href="mailto:vaishnavisriyaa@meetlevan.com">vaishnavisriyaa@meetlevan.com</a></div>
   </div>
 </section>
@@ -170,7 +178,7 @@ footer .logo{font-size:19px;color:var(--ink)}
 <footer class="band">
   <div class="wrap">
     <a class="logo" href="#top"><span class="mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#03110b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v16h12"/></svg></span><span>Meet<b>Levan</b></span></a>
-    <span>Transformational impact in healthcare. Coming soon.</span>
+    <span>Healthcare is overdue for a revolution. Coming soon.</span>
     <span>© <span id="yr">2026</span> MeetLevan</span>
   </div>
 </footer>
@@ -204,7 +212,7 @@ footer .logo{font-size:19px;color:var(--ink)}
   }
 
   /* rotating healthcare moments */
-  const words=['more human.','more connected.','more accessible.','more intelligent.','radically better.','ready for what’s next.'];
+  const words=['never out of reach.','one step ahead.','built around you.','as fast as life.','radically more human.','finally, effortless.'];
   const rot=document.getElementById('rot');
   rot.innerHTML=words.map((w,i)=>`<span class="${i?'':'on'}">${w}</span>`).join('');
   if(!reduce){
